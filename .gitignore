@@ -1,0 +1,11 @@
+target/
+build/
+bin/
+obj/
+BenchmarkDotNet.Artifacts/
+*.exe
+*.o
+.vscode/
+.idea/
+/dbms
+/state.txt
