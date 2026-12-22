@@ -1,4 +1,9 @@
-#include "adt.hpp"
+#include "array.hpp"
+#include "buffer.hpp"
+#include "list.hpp"
+#include "tree.hpp"
+#include <algorithm>
+#include <string>
 #include <fstream>
 #include <iostream>
 #include <map>
